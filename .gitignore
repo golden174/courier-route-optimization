@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/routing.py
+!/validation.py
+!/build_db.py
+!/build_matrix.py
+!/kmeans.ipynb
+!/hierarchical.ipynb
+!/assets/
+!/assets/assignments.png
+!/assets/workload.png
